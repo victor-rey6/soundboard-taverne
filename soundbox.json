@@ -38,10 +38,10 @@
    "orig": "forêt.mp3"
   },
   {
-   "name": "Montagne",
-   "file": "",
+   "name": "Voyage paisible",
+   "file": "sons/07-voyage-paisible.mp3",
    "vol": 100,
-   "orig": ""
+   "orig": "voyage paisible.mp3"
   },
   {
    "name": "Boutique",
@@ -50,16 +50,16 @@
    "orig": "Boutique.mp3"
   },
   {
-   "name": "Ville (jour)",
-   "file": "sons/09-ville-jour.mp3",
+   "name": "Village",
+   "file": "sons/09-village.mp3",
    "vol": 100,
    "orig": "ville.mp3"
   },
   {
-   "name": "Ville (nuit)",
-   "file": "",
+   "name": "Ville active",
+   "file": "sons/10-ville-active.mp3",
    "vol": 100,
-   "orig": ""
+   "orig": "Ville active (jour).mp3"
   },
   {
    "name": "Feu de camp",
@@ -72,6 +72,30 @@
    "file": "sons/12-tempete.mp3",
    "vol": 100,
    "orig": "tempête.mp3"
+  },
+  {
+   "name": "Magie",
+   "file": "sons/13-magie.mp3",
+   "vol": 100,
+   "orig": "Magie.mp3"
+  },
+  {
+   "name": "Nuit calme",
+   "file": "sons/14-nuit-calme.mp3",
+   "vol": 100,
+   "orig": "Nuit calme.mp3"
+  },
+  {
+   "name": "Cri dragon",
+   "file": "sons/15-cri-dragon.mp3",
+   "vol": 100,
+   "orig": "Dragon.mp3"
+  },
+  {
+   "name": "Réflexion",
+   "file": "sons/16-reflexion.mp3",
+   "vol": 100,
+   "orig": "réflexion.mp3"
   }
  ]
 }
